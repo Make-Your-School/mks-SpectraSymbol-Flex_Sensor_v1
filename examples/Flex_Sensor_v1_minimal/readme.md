@@ -2,8 +2,8 @@
 
 Durch Biegen des Sensors ändert sich die Helligkeit einer LED.
 
-- schließe den Biege-Sensor als Spannungsteiler (mit einem Widerstand) an Pin A0 an
-- schließe eine LED (mit Vorwiderstand) an Pin D3 an
+- schließe den Biege-Sensor an, wie oben unter *Anschließen* beschrieben
+- schließe eine LED über einen 220 Ω Widerstand zwischen Pin D3 und GND an
 - lade den Beispiel-Code auf den Arduino
 - biege den Sensor
 

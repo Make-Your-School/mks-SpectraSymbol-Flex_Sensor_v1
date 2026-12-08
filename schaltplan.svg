@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="370" viewBox="0 0 580 370" font-family="sans-serif">
+<title>Schaltplan: Biegesensor als Spannungsteiler am Arduino</title>
+<rect width="580" height="370" fill="#fff"/>
+<g fill="none" stroke="#000" stroke-width="2.5">
+<rect x="400" y="40" width="140" height="300" rx="8" fill="#e3f2f3"/>
+<text x="485" y="255" font-size="20" text-anchor="middle" font-weight="bold" fill="#000" stroke="none">Arduino</text>
+<circle cx="400" cy="70" r="5" fill="#fff"/>
+<text x="414" y="76" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">5V</text>
+<circle cx="400" cy="190" r="5" fill="#fff"/>
+<text x="414" y="196" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">A0</text>
+<circle cx="400" cy="310" r="5" fill="#fff"/>
+<text x="414" y="316" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">GND</text>
+<polyline points="200,70 395,70"/>
+<polyline points="200,70 200,95"/>
+<rect x="186" y="95" width="28" height="70" fill="#fff"/>
+<polyline points="200,165 200,215"/>
+<text x="176" y="126" font-size="18" text-anchor="end" font-weight="normal" fill="#000" stroke="none">R1</text>
+<text x="176" y="148" font-size="18" text-anchor="end" font-weight="normal" fill="#000" stroke="none">10 kΩ</text>
+<circle cx="200" cy="190" r="4.5" fill="#000" stroke="none"/>
+<polyline points="200,190 395,190"/>
+<rect x="186" y="215" width="28" height="70" fill="#fff"/>
+<polyline points="200,285 200,310 395,310"/>
+<polyline points="166,282 236,220"/>
+<polygon points="236.0,220.0 225.6,223.5 231.3,229.9" fill="#000" stroke="none"/>
+<text x="150" y="256" font-size="18" text-anchor="end" font-weight="bold" fill="#000" stroke="none">Biegesensor</text>
+</g>
+</svg>
