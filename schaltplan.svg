@@ -1,28 +1,43 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="370" viewBox="0 0 580 370" font-family="sans-serif">
-<title>Schaltplan: Biegesensor als Spannungsteiler am Arduino</title>
-<rect width="580" height="370" fill="#fff"/>
-<g fill="none" stroke="#000" stroke-width="2.5">
-<rect x="400" y="40" width="140" height="300" rx="8" fill="#e3f2f3"/>
-<text x="485" y="255" font-size="20" text-anchor="middle" font-weight="bold" fill="#000" stroke="none">Arduino</text>
-<circle cx="400" cy="70" r="5" fill="#fff"/>
-<text x="414" y="76" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">5V</text>
-<circle cx="400" cy="190" r="5" fill="#fff"/>
-<text x="414" y="196" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">A0</text>
-<circle cx="400" cy="310" r="5" fill="#fff"/>
-<text x="414" y="316" font-size="18" text-anchor="start" font-weight="normal" fill="#000" stroke="none">GND</text>
-<polyline points="200,70 395,70"/>
-<polyline points="200,70 200,95"/>
-<rect x="186" y="95" width="28" height="70" fill="#fff"/>
-<polyline points="200,165 200,215"/>
-<text x="176" y="126" font-size="18" text-anchor="end" font-weight="normal" fill="#000" stroke="none">R1</text>
-<text x="176" y="148" font-size="18" text-anchor="end" font-weight="normal" fill="#000" stroke="none">10 kΩ</text>
-<circle cx="200" cy="190" r="4.5" fill="#000" stroke="none"/>
-<polyline points="200,190 395,190"/>
-<rect x="186" y="215" width="28" height="70" fill="#fff"/>
-<polyline points="200,285 200,310 395,310"/>
-<polyline points="166,282 236,220"/>
-<polygon points="236.0,220.0 225.6,223.5 231.3,229.9" fill="#000" stroke="none"/>
-<text x="150" y="256" font-size="18" text-anchor="end" font-weight="bold" fill="#000" stroke="none">Biegesensor</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 370" width="580" height="370" role="img" aria-labelledby="t d">
+  <title id="t">Schaltplan: Biegesensor als Spannungsteiler am Arduino</title>
+  <desc id="d">Von 5V führt ein 10 kΩ Widerstand zum Pin A0. Vom selben Punkt führt der Biegesensor nach GND.</desc>
+  <style>
+    :root { color: #000; }
+    @media (prefers-color-scheme: dark) { :root { color: #fff; } }
+    .l { stroke: currentColor; stroke-width: 2.5; fill: none; stroke-linejoin: round; }
+    .a { stroke: currentColor; stroke-width: 6; }
+    .h { stroke: currentColor; stroke-width: 2.5; stroke-dasharray: 9 6; fill: none; }
+    .d { fill: currentColor; }
+    .f { fill: currentColor; fill-opacity: 0.12; stroke: currentColor; stroke-width: 2.5; }
+    text { fill: currentColor; font-family: sans-serif; font-size: 18px; }
+    .s { font-size: 16px; }
+    .b { font-weight: bold; }
+    .p { font-size: 22px; font-weight: bold; }
+  </style>
+  <mask id="pins" maskUnits="userSpaceOnUse" x="0" y="0" width="580" height="370">
+    <rect x="0" y="0" width="580" height="370" fill="#fff"/><circle cx="400" cy="70" r="5" fill="#000"/><circle cx="400" cy="190" r="5" fill="#000"/><circle cx="400" cy="310" r="5" fill="#000"/>
+  </mask>
+  <g mask="url(#pins)">
+    <rect class="f" x="400" y="40" width="140" height="300" rx="8"/>
+    <polyline class="l" points="200,70 400,70"/>
+    <polyline class="l" points="200,70 200,95"/>
+    <rect class="l" x="186" y="95" width="28" height="70" rx="0"/>
+    <polyline class="l" points="200,165 200,215"/>
+    <circle class="d" cx="200" cy="190" r="4.5"/>
+    <polyline class="l" points="200,190 400,190"/>
+    <rect class="l" x="186" y="215" width="28" height="70" rx="0"/>
+    <polyline class="l" points="200,285 200,310 400,310"/>
+    <polyline class="l" points="166,282 236,220"/>
+    <polygon class="d" points="236,220 226,224 231,230"/>
+  </g>
+  <circle class="l" cx="400" cy="70" r="5"/>
+  <circle class="l" cx="400" cy="190" r="5"/>
+  <circle class="l" cx="400" cy="310" r="5"/>
+  <text class="b" x="485" y="255" text-anchor="middle">Arduino</text>
+  <text x="414" y="76">5V</text>
+  <text x="414" y="196">A0</text>
+  <text x="414" y="316">GND</text>
+  <text x="176" y="126" text-anchor="end">R1</text>
+  <text x="176" y="148" text-anchor="end">10 kΩ</text>
+  <text class="b" x="150" y="256" text-anchor="end">Biegesensor</text>
 </svg>
