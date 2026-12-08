@@ -10,7 +10,7 @@ Durch Biegen des Sensors ändert sich die Helligkeit einer LED.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - dort erscheint der gemessene Wert
 
 Weitere Informationen: [ardumotive - flex sensor](http://www.ardumotive.com/how-to-use-a-flex-sensor-en.html)

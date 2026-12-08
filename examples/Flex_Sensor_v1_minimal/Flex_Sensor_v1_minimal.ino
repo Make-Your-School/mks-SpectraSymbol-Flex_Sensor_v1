@@ -17,7 +17,7 @@ int value; //save analog value
 void setup(){
   
   pinMode(ledPin, OUTPUT);  //Set pin 3 as 'output'
-  Serial.begin(9600);       //Begin serial communication
+  Serial.begin(115200);       //Begin serial communication
 
 }
 
