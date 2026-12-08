@@ -1,3 +1,5 @@
+// Beispiel um eine LED mit dem Biege-Sensor zu dimmen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 /* How to use a flex sensor/resistro - Arduino Tutorial
    Fade an LED with a flex sensor
