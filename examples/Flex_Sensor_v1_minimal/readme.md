@@ -11,8 +11,8 @@ Durch Biegen des Sensors ändert sich die Helligkeit einer LED.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- dort erscheint der gemessene Wert
+- dort erscheinen der gemessene Wert und die Helligkeit der LED
 
 Weitere Informationen: [ardumotive - flex sensor](http://www.ardumotive.com/how-to-use-a-flex-sensor-en.html)
 
-Tipp: passe die Werte `700` und `900` im `map` Befehl an die Werte deines Sensors an.
+Tipp: lies im Seriellen Monitor die Werte für den geraden und den gebogenen Sensor ab und trage sie im Sketch bei `wertGerade` und `wertGebogen` ein.
