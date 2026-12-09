@@ -1,5 +1,6 @@
 // Beispiel um eine LED mit dem Biege-Sensor zu dimmen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SpectraSymbol-Flex_Sensor_v1
 
 /* basiert auf: How to use a flex sensor/resistor - Arduino Tutorial
    http://www.ardumotive.com/how-to-use-a-flex-sensor-en.html
