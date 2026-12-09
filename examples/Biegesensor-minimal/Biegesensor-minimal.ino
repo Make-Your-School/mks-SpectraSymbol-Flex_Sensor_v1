@@ -25,7 +25,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Flex_Sensor_v1_minimal.ino");
+    Serial.println("Biegesensor-minimal.ino");
 
     pinMode(sensorPin, INPUT);
     pinMode(ledPin, OUTPUT);
